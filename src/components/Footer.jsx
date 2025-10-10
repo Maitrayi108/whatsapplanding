@@ -1,4 +1,4 @@
-function Footer() {
+export default function Footer() {
   return (
     <footer className="footer">
       <div>© 2025 MyBrand. All rights reserved.</div>

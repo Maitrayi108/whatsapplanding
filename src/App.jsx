@@ -7,10 +7,10 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 // Import pages
-import Home from "./pages/Home";
-import Products from "./pages/Products";
-import Categories from "./pages/Categories";
-import Contact from "./pages/Contact";
+import Home from "./components/Home";
+import Products from "./components/Products";
+import Categories from "./components/Categories";
+import Contact from "./components/ContactUs";
 
 function App() {
   return (
